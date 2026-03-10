@@ -1,0 +1,62 @@
+const products=[{
+    id:1,
+    name:"Fan",
+    category:"Electronics",
+    price:2000
+},
+{
+    id:2,
+    name:"Pen",
+    category:"Stationary",
+    price:40
+},
+{
+    id:3,
+    name:"Notebook",
+    category:"Stationary",
+    price:70
+},
+{
+    id:4,
+    name:"Mobile",
+    category:"Electronics",
+    price:35000
+},
+{
+    id:5,
+    name:"DOLO-650",
+    category:"Medical",
+    price:100
+},
+{
+    id:6,
+    name:"Maggi",
+    category:"Food",
+    price:30
+},
+{
+    id:7,
+    name:"Necklace",
+    category:"Jewellery",
+    price:100000
+},
+{
+    id:8,
+    name:"Dumbles-10kg",
+    category:"Fitness",
+    price:2500
+},
+{
+    id:9,
+    name:"Yoga Mat",
+    category:"Fitness",
+    price:2000
+},
+{
+    id:10,
+    name:"Cotton T-shirt",
+    category:"Clothing",
+    price:500
+},]
+
+export default products
